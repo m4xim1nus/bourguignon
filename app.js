@@ -68,9 +68,9 @@
     var etat = document.getElementById('etat-cuisine');
     if (etat) {
       var cfg = lire();
-      var morceaux = ['fours', 'commis'].map(function (k) { return libelle(k, r[k], 'court'); });
+      var morceaux = [];
       Object.keys(r).forEach(function (k) {
-        if (k !== 'fours' && k !== 'commis' && libelle(k, r[k], 'court')) morceaux.push(libelle(k, r[k], 'court'));
+        if (libelle(k, r[k], 'court')) morceaux.push(libelle(k, r[k], 'court'));
       });
       var debut = cfg && cfg.releve ? 'Cuisine relevée : ' : 'Cuisine pas encore relevée, plan supposé : ';
       etat.innerHTML = '';
