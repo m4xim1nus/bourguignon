@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Brigade · Bœuf bourguignon pour 30</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site">
+  <a class="site-nom" href="index.html">Bœuf bourguignon pour 30</a>
+  <nav aria-label="Pages"><a href="index.html">Vue d&#x27;ensemble</a><a href="samedi.html">Plan du samedi</a><a href="recette.html">Recette</a><a href="brigade.html" aria-current="page">Brigade</a><a href="vendredi.html">Vendredi soir</a><a href="courses.html">Courses et matériel</a><a href="preparer.html">Se préparer</a></nav>
+</header>
+<p id="etat-cuisine" class="etat"></p>
+<main>
+<h1>Brigade</h1>
+<p class="lead">Une fiche par poste. Chaque commis garde la sienne sur lui ; les détails des gestes sont dans la <a href="recette.html">recette</a>.</p>
+<p class="ecran doux">Pour imprimer : chaque fiche commence sur une nouvelle page.</p>
+
+<h2>Qui fait quoi</h2>
+<p>Avec <span data-si="commis=2" hidden>2</span><span data-si="commis=3">3</span><span data-si="commis=4" hidden>4</span><span data-si="commis=5" hidden>5 ou plus</span> commis :</p>
+<table data-si="commis=2" hidden><tbody><tr><td>Commis 1</td><td>Poste four, puis la sauce avec le chef. La réduction du vin passe au chef.</td></tr><tr><td>Commis 2</td><td>Poste légumes.</td></tr><tr><td>Plonge</td><td>Chacun lave ce qu&#x27;il salit, au fil de l&#x27;eau.</td></tr></tbody></table><table data-si="commis=3"><tbody><tr><td>Commis 1</td><td>Poste four.</td></tr><tr><td>Commis 2</td><td>Poste légumes.</td></tr><tr><td>Commis 3</td><td>Poste sauce et plonge.</td></tr></tbody></table><table data-si="commis=4" hidden><tbody><tr><td>Commis 1</td><td>Poste four.</td></tr><tr><td>Commis 2</td><td>Poste légumes.</td></tr><tr><td>Commis 3</td><td>Poste sauce et plonge, partie sauce.</td></tr><tr><td>Commis 4</td><td>Plonge, épluchage des pommes de terre, salade, purée, buffet.</td></tr></tbody></table><table data-si="commis=5" hidden><tbody><tr><td>Commis 1</td><td>Poste four.</td></tr><tr><td>Commis 2</td><td>Poste légumes.</td></tr><tr><td>Commis 3</td><td>Poste sauce et plonge, partie sauce.</td></tr><tr><td>Commis 4</td><td>Plonge, épluchage des pommes de terre, salade, purée, buffet.</td></tr><tr><td>Commis 5 et suivants</td><td>Renfort : plonge, salle, buffet.</td></tr></tbody></table>
+
+<h2>Règles pour tout le monde</h2>
+<ul>
+  <li><strong>Hotte en marche</strong> dès qu'un feu ou un four est allumé. Le détecteur de fumée est très sensible.</li>
+  <li><strong>Mains lavées</strong> en arrivant, après avoir touché de la viande crue, et après la poubelle.</li>
+  <li><strong>Viande crue sur la planche rouge</strong> uniquement. Le cuit ne passe jamais là où le cru est passé.</li>
+  <li><strong>« Chaud ! » et « Derrière ! »</strong> : on annonce quand on se déplace avec une plaque, une marmite ou un couteau.</li>
+  <li><strong>Maniques sèches</strong> : un torchon humide transmet la chaleur et brûle.</li>
+  <li><strong>À deux</strong> pour porter une marmite de liquide bouillant ou un bac plein.</li>
+  <li><strong>On annonce quand on a fini</strong>, et on demande au chef avant d'improviser. Personne ne sale la sauce sauf le chef.</li>
+  <li><strong>La plonge au fil de l'eau</strong> : une plaque sale va à tremper tout de suite, à l'eau chaude.</li>
+</ul>
+
+<section class="fiche">
+<h2>Poste four</h2>
+<p><strong>Ta mission</strong> : colorer toute la viande sans la brûler ni déclencher l'alarme. Ensuite, la queue, puis la purée.</p>
+<h3>Tes horaires</h3>
+<table class="planning"><tbody><tr data-si="fours=1" hidden><td class="h">8 h 30 – 9 h</td><td>Hotte en marche, préchauffage <span class="doux">(<span class="t-col">250 °C</span>)</span></td></tr><tr data-si="fours=1 sel=non" hidden><td class="h">8 h 30 – 9 h</td><td>Briefing ; viande salée avec les sachets, épongée, huilée, posée sur les plaques</td></tr><tr data-si="fours=1 sel=oui" hidden><td class="h">8 h 45 – 9 h</td><td>Briefing ; viande épongée, huilée, posée sur les plaques</td></tr><tr data-si="fours=1" hidden><td class="h">9 h – 9 h 45</td><td>Fournée 1 : queue à sec et 1 plaque de viande <span class="doux">(<span class="t-col">250 °C</span>)</span></td></tr><tr data-si="fours=2"><td class="h">9 h 15 – 9 h 45</td><td>Hotte en marche, préchauffage <span class="doux">(<span class="t-col">250 °C</span>)</span></td></tr><tr data-si="fours=2"><td class="h">9 h 15 – 9 h 45</td><td>Préchauffage <span class="doux">(<span class="t-col">250 °C</span>)</span></td></tr><tr data-si="fours=2 sel=non" hidden><td class="h">9 h 15 – 9 h 45</td><td>Briefing ; viande salée avec les sachets, épongée, huilée, posée sur les plaques</td></tr><tr data-si="fours=2 sel=oui"><td class="h">9 h 30 – 9 h 45</td><td>Briefing ; viande épongée, huilée, posée sur les plaques</td></tr><tr data-si="fours=2"><td class="h">9 h 45 – 10 h 20</td><td>Fournée 1 : viande, 2 plaques, retournée à mi-cuisson <span class="doux">(<span class="t-col">250 °C</span>)</span></td></tr><tr data-si="fours=1" hidden><td class="h">9 h 45 – 10 h 20</td><td>Fournée 2 : viande, 2 plaques <span class="doux">(<span class="t-col">250 °C</span>)</span></td></tr><tr data-si="fours=2"><td class="h">9 h 45 – 10 h 30</td><td>Queue de bœuf à sec, retournée à mi-cuisson <span class="doux">(<span class="t-col">250 °C</span>)</span></td></tr><tr data-si="fours=2"><td class="h">10 h 20 – 10 h 55</td><td>Fournée 2 : viande, 2 plaques <span class="doux">(<span class="t-col">250 °C</span>)</span></td></tr><tr data-si="fours=1" hidden><td class="h">10 h 20 – 10 h 55</td><td>Fournée 3 : reste <span class="doux">(<span class="t-col">250 °C</span>)</span></td></tr><tr data-si="fours=2"><td class="h">10 h 30 – 11 h 05</td><td>Fournée 3 : reste éventuel <span class="doux">(<span class="t-col">250 °C</span>)</span></td></tr><tr data-si="fours=1" hidden><td class="h">10 h 55 – 11 h 15</td><td>Porte ouverte : le four redescend à 150 °C</td></tr><tr data-si="fours=2"><td class="h">11 h 05 – 11 h 15</td><td>Portes ouvertes : les fours redescendent à 150 °C</td></tr><tr><td class="h">13 h – 13 h 30</td><td>Déjeuner de la brigade</td></tr><tr><td class="h">15 h – 16 h 30</td><td>Queue effilochée, plonge</td></tr><tr><td class="h">16 h 45 – 18 h 45</td><td>Marge si les joues traînent ; rangement ; buffet installé</td></tr><tr><td class="h">18 h 45 – 19 h 40</td><td>Pommes de terre : départ eau froide salée, 2 marmites</td></tr><tr><td class="h">19 h 40 – 20 h</td><td>Purée : presse-purée, beurre, lait chaud ; remise au chaud</td></tr><tr><td class="h">20 h 15 – 20 h 30</td><td>Garniture et persil sur les bacs ; 2 bacs de viande et la purée sur le buffet ; salade assaisonnée ; pain</td></tr><tr><td class="h">20 h 30</td><td>Service au buffet ; un bac vide est remplacé par un bac chaud</td></tr></tbody></table>
+<h3>Les gestes</h3>
+<ul>
+  <li data-si="sel=non" hidden>Au briefing, saler la viande avec les sachets (joue, paleron, queue), sur toutes les faces, sans frotter.</li>
+  <li>Éponger la viande, l'huiler à la main dans un saladier (2 c. à soupe par plaque), puis l'étaler en une couche, avec 2 cm d'écart, à raison de 2 à 2,5 kg par plaque.</li>
+  <li>Cuire 25 à 35 min à <span class="t-col">250 °C</span><span data-si="alarme=oui" hidden> (5 min de plus, à cette température)</span>, en retournant une fois à la pince, quand le dessous est brun.</li>
+  <li>La queue va à sec, sans huile, pour 40 à 45 min, retournée à mi-cuisson.</li>
+  <li>À la sortie, mettre la viande dans les bacs, vider le gras dans un bol, puis déglacer la plaque chaude avec un verre de vin. Gratter les sucs et passer le tout au poste sauce, à travers la passoire.</li>
+  <li>Vers 15 h, effilocher la chair de la queue (sans les os) et la donner au chef.</li>
+  <li>À 18 h 45, la purée avec le poste légumes.</li>
+</ul>
+<h3>Attention</h3>
+<ul>
+  <li>Si ça fume beaucoup : vider le gras de la plaque et prévenir le chef.</li>
+  <li>Une plaque brûlante ne se pose jamais directement sur le plan de travail : utiliser une grille ou le dessus du piano.</li>
+  <li>Plus de viande sur une plaque, ce n'est pas plus vite : ça bout au lieu de colorer.</li>
+</ul>
+<p><strong>C'est fini quand</strong> toute la viande est brune sur 2 faces, que les plaques sont déglacées et que les fours sont redescendus à 150 °C.</p>
+</section>
+
+<section class="fiche">
+<h2>Poste légumes</h2>
+<p><strong>Ta mission</strong> : les aromates du matin, la garniture (grelots, champignons, lardons), les pommes de terre, la salade, puis la purée.</p>
+<h3>Tes horaires</h3>
+<table class="planning"><tbody><tr data-si="fours=1 sel=non" hidden><td class="h">8 h 30 – 9 h</td><td>Briefing ; viande salée avec les sachets, épongée, huilée, posée sur les plaques</td></tr><tr data-si="fours=1 sel=oui" hidden><td class="h">8 h 45 – 9 h</td><td>Briefing ; viande épongée, huilée, posée sur les plaques</td></tr><tr data-si="fours=1" hidden><td class="h">9 h – 10 h 30</td><td>Aromates taillés, revenus 15 min, ail et concentré pincés <span class="doux">(feu moyen)</span></td></tr><tr data-si="fours=2 sel=non" hidden><td class="h">9 h 15 – 9 h 45</td><td>Briefing ; viande salée avec les sachets, épongée, huilée, posée sur les plaques</td></tr><tr data-si="fours=2 sel=oui"><td class="h">9 h 30 – 9 h 45</td><td>Briefing ; viande épongée, huilée, posée sur les plaques</td></tr><tr data-si="fours=2"><td class="h">9 h 45 – 11 h</td><td>Aromates taillés, revenus 15 min, ail et concentré pincés <span class="doux">(feu moyen)</span></td></tr><tr><td class="h">11 h 30 – 14 h</td><td>Garniture : grelots glacés, champignons, lardons ; puis au frigo</td></tr><tr><td class="h">13 h – 13 h 30</td><td>Déjeuner de la brigade</td></tr><tr><td class="h">14 h – 14 h 45</td><td>Salade lavée et essorée, vinaigrette, persil haché</td></tr><tr><td class="h">16 h 45 – 18 h 45</td><td>Marge si les joues traînent ; rangement ; buffet installé</td></tr><tr><td class="h">18 h 45 – 19 h 40</td><td>Pommes de terre : départ eau froide salée, 2 marmites</td></tr><tr><td class="h">19 h 40 – 20 h</td><td>Purée : presse-purée, beurre, lait chaud ; remise au chaud</td></tr><tr><td class="h">20 h 15 – 20 h 30</td><td>Garniture et persil sur les bacs ; 2 bacs de viande et la purée sur le buffet ; salade assaisonnée ; pain</td></tr><tr><td class="h">20 h 30</td><td>Service au buffet ; un bac vide est remplacé par un bac chaud</td></tr></tbody></table>
+<h3>Les gestes</h3>
+<ul>
+  <li><strong>Aromates</strong> : couper les carottes, les oignons et le céleri en tronçons de 3–4 cm, sans soigner la coupe. Les faire revenir 15 min à feu moyen, puis ajouter l'ail, le concentré et les anchois et remuer 3 à 4 min.</li>
+  <li><strong>Bouquets garnis</strong> : en faire 4. Plier un vert de poireau autour du thym, du laurier, d'un bout de céleri et des queues de persil, puis ficeler.</li>
+  <li><strong>Grelots</strong> : ils cuisent encore surgelés, avec du beurre, du sucre, du sel et de l'eau à mi-hauteur. Couvrir, puis découvrir et les rouler jusqu'à ce qu'ils soient bruns et brillants.</li>
+  <li><strong>Champignons</strong> : dans une poêle très chaude, par fournées de 400 g. Ne pas remuer pendant 2 min, et saler à la fin.</li>
+  <li><strong>Lardons</strong> : des bâtonnets de 1 cm, départ à froid, côté gras dessous, puis égouttés.</li>
+  <li><strong>Salade</strong> : la laver, l'essorer et la ranger en sacs au frigo. Mettre la vinaigrette en bocal. Les endives s'émincent au dernier moment.</li>
+  <li><strong>Persil</strong> : les feuilles seulement, hachées pas trop fin, après 14 h.</li>
+  <li><strong>Purée</strong> : départ eau froide salée, puis égoutter, dessécher, écraser au presse-purée, ajouter le beurre froid, puis le lait chaud. Jamais de mixeur.</li>
+</ul>
+<h3>Attention</h3>
+<ul>
+  <li>Champignons en trop grosse quantité dans la poêle : ils rendent leur eau et bouillent.</li>
+  <li>Grelots : la fin va vite, le sucre brûle en une minute.</li>
+  <li>Pommes de terre : des morceaux de même taille, sinon certains s'écrasent pendant que d'autres restent crus.</li>
+</ul>
+<p><strong>C'est fini quand</strong> la garniture est au frigo dans 3 boîtes, que les pommes de terre sont dans l'eau, que la salade, la vinaigrette et le persil sont prêts, et le soir quand la purée est au chaud.</p>
+</section>
+
+<section class="fiche">
+<h2>Poste sauce et plonge</h2>
+<p><strong>Ta mission</strong> : avoir le vin réduit et le fond bouillant prêts pour le montage. Faire la plonge en continu, puis aider le chef pour la sauce, tenir le maintien au chaud et le buffet, et s'occuper des restes.</p>
+<h3>Tes horaires</h3>
+<table class="planning"><tbody><tr data-si="fours=1 sel=non" hidden><td class="h">8 h 30 – 9 h</td><td>Briefing ; viande salée avec les sachets, épongée, huilée, posée sur les plaques</td></tr><tr data-si="fours=1 sel=oui" hidden><td class="h">8 h 45 – 9 h</td><td>Briefing ; viande épongée, huilée, posée sur les plaques</td></tr><tr data-si="fours=1" hidden><td class="h">9 h – 10 h 45</td><td>Vin réduit de moitié et écumé, déglaçages ajoutés ; fond porté à ébullition <span class="doux">(feu vif)</span></td></tr><tr data-si="fours=2 sel=non" hidden><td class="h">9 h 15 – 9 h 45</td><td>Briefing ; viande salée avec les sachets, épongée, huilée, posée sur les plaques</td></tr><tr data-si="fours=2 sel=oui"><td class="h">9 h 30 – 9 h 45</td><td>Briefing ; viande épongée, huilée, posée sur les plaques</td></tr><tr data-si="fours=2"><td class="h">9 h 45 – 11 h</td><td>Vin réduit de moitié et écumé, déglaçages ajoutés ; fond porté à ébullition <span class="doux">(feu vif)</span></td></tr><tr data-si="fours=1 etuve=braise" hidden><td class="h">10 h 30 – 11 h 15</td><td>Étuve préchauffée <span class="doux">(150 °C)</span></td></tr><tr data-si="fours=1" hidden><td class="h">10 h 55 – 11 h 15</td><td>Montage des plats, mouillage bouillant aux 3/4, papier et alu</td></tr><tr data-si="fours=2"><td class="h">11 h 05 – 11 h 30</td><td>Montage des plats, mouillage bouillant aux 3/4, papier et alu</td></tr><tr><td class="h">11 h 30 – 13 h</td><td>Plonge ; pommes de terre épluchées, gardées dans l&#x27;eau froide</td></tr><tr><td class="h">13 h – 13 h 30</td><td>Déjeuner de la brigade</td></tr><tr data-si="etuve=chaud"><td class="h">14 h 30 – 20 h 30</td><td>Étuve : viande en attente, puis plats finis, puis purée <span class="doux">(75–80 °C)</span></td></tr><tr data-si="fours=2 etuve=braise" hidden><td class="h">14 h 30 – 20 h 30</td><td>Étuve : viande en attente, puis plats finis, puis purée <span class="doux">(75–80 °C)</span></td></tr><tr><td class="h">15 h – 16 h 30</td><td>Sauce : chinois, dégraissage, réduction à la nappe, rectification <span class="doux">(feu vif)</span></td></tr><tr data-si="fours=1 etuve=braise" hidden><td class="h">15 h – 20 h 30</td><td>Four droit : paleron en attente, puis plats finis <span class="doux">(95–100 °C)</span></td></tr><tr data-si="fours=2 etuve=non" hidden><td class="h">15 h – 20 h 30</td><td>Four droit : viande en attente, puis plats finis, puis purée <span class="doux">(95–100 °C)</span></td></tr><tr data-si="fours=1 etuve=braise" hidden><td class="h">15 h 30 – 20 h 30</td><td>Étuve ramenée à 75–80 °C après la sortie des joues : plats finis, purée <span class="doux">(75–80 °C)</span></td></tr><tr data-si="fours=2 etuve=non" hidden><td class="h">15 h 30 – 20 h 30</td><td>Four gauche : plats finis <span class="doux">(95–100 °C)</span></td></tr><tr data-si="fours=1 etuve=non" hidden><td class="h">15 h 30 – 20 h 30</td><td>Four droit : viande en attente, puis plats finis, puis purée <span class="doux">(95–100 °C)</span></td></tr><tr><td class="h">16 h 45 – 18 h 45</td><td>Marge si les joues traînent ; rangement ; buffet installé</td></tr><tr><td class="h">20 h 15 – 20 h 30</td><td>Garniture et persil sur les bacs ; 2 bacs de viande et la purée sur le buffet ; salade assaisonnée ; pain</td></tr><tr><td class="h">20 h 30</td><td>Service au buffet ; un bac vide est remplacé par un bac chaud</td></tr><tr><td class="h">22 h – 23 h</td><td>Restes : bacs bas, bain de glace, frigo (de 63 à 10 °C en moins de 2 h)</td></tr></tbody></table>
+<h3>Les gestes</h3>
+<ul>
+  <li><strong>Vin</strong> : 6 bouteilles dans la marmite la plus large, à feu vif, à découvert. Marquer le niveau de départ sur une cuillère en bois, écumer, et réduire de moitié (environ 2,25 L). Les déglaçages s'y ajoutent.</li>
+  <li><strong>Fond</strong> : 4 L, à porter à ébullition juste avant le montage.</li>
+  <li><strong>Plonge</strong> : les plaques vont à tremper dès qu'elles sont déglacées. Les bacs et les ustensiles doivent revenir propres au fil de la matinée.</li>
+  <li data-si="etuve=chaud"><strong>Étuve</strong> : l'allumer à 14 h 30 et vérifier à la sonde qu'elle tient 75–80 °C. Ne pas se fier au cadran.</li>
+  <li data-si="etuve=braise fours=2" hidden><strong>Étuve</strong> : l'allumer à 14 h 30 et vérifier à la sonde qu'elle tient 75–80 °C. Ne pas se fier au cadran.</li>
+  <li data-si="etuve=braise fours=1" hidden><strong>Étuve</strong> : la préchauffer à 150 °C à 10 h 30 pour les joues. Après leur sortie, la ramener à 75–80 °C, porte ouverte quelques minutes, et vérifier à la sonde.</li>
+  <li data-si="etuve=non" hidden><strong>Maintien au chaud</strong> : au four, à 95–100 °C, plats couverts. Vérifier à la sonde.</li>
+  <li><strong>Sauce</strong> : tenir la passoire fine pendant que le chef verse, presser les aromates à la louche, puis dégraisser.</li>
+  <li><strong>Buffet</strong> : quand un bac est presque vide, le remplacer par un bac chaud. Ne jamais reverser un bac tiède dans un bac chaud.</li>
+  <li><strong>Restes</strong>, vers 22 h : les répartir dans des bacs bas (5 cm au plus), dans un bain d'eau glacée, puis au frigo.</li>
+</ul>
+<h3>Attention</h3>
+<ul>
+  <li>Une marmite de vin bouillant pèse lourd : on la déplace à deux.</li>
+  <li>Si le vin s'enflamme sur le gaz, éloigner les mains et poser un couvercle.</li>
+  <li>En fin de réduction, remuer le fond : ça peut attacher.</li>
+</ul>
+<p><strong>C'est fini quand</strong> le vin est réduit et le fond bout à l'heure du montage, quand la sauce est passée et dégraissée, et quand les restes sont au frigo.</p>
+</section>
+
+</main>
+<footer class="site">Version du 8 décembre 2026. Dîner samedi à 20 h 30, date à fixer.</footer>
+<script type="application/json" id="questions">{"questions": [{"cle": "fours", "reponses": [{"v": "2", "libelle": "Oui, 2 fours", "court": "2 fours"}, {"v": "1", "libelle": "Non, un seul four", "court": "1 seul four"}]}, {"cle": "etuve", "reponses": [{"v": "braise", "libelle": "140 °C ou plus", "court": "étuve qui braise"}, {"v": "chaud", "libelle": "Entre 65 et 140 °C", "court": ""}, {"v": "non", "libelle": "Moins de 65 °C, ou elle ne marche pas", "court": "pas d'étuve"}]}, {"cle": "bacs", "reponses": [{"v": "oui", "libelle": "Oui", "court": ""}, {"v": "non", "libelle": "Non", "court": "sans bacs gastro au four"}]}, {"cle": "alarme", "reponses": [{"v": "non", "libelle": "Non", "court": ""}, {"v": "oui", "libelle": "Oui", "court": "coloration à 230 °C"}]}, {"cle": "frigo", "reponses": [{"v": "oui", "libelle": "Oui", "court": ""}, {"v": "non", "libelle": "Non, pas la place ou pas assez froid", "court": "viande en glacière"}]}, {"cle": "sel", "reponses": [{"v": "oui", "libelle": "Oui", "court": ""}, {"v": "non", "libelle": "Non", "court": "salage samedi matin"}]}, {"cle": "commis", "reponses": [{"v": "2", "libelle": "2", "court": "2 commis"}, {"v": "3", "libelle": "3", "court": "3 commis"}, {"v": "4", "libelle": "4", "court": "4 commis"}, {"v": "5", "libelle": "5 ou plus", "court": "5 commis ou plus"}]}], "defaut": {"fours": "2", "etuve": "chaud", "bacs": "oui", "alarme": "non", "frigo": "oui", "sel": "oui", "commis": "3"}}</script>
+<script src="app.js"></script>
+</body>
+</html>
