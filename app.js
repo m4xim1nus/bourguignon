@@ -295,6 +295,11 @@
       else if (i < liste.length - 1) aller(liste[i + 1]); else majFeuille();
     });
     feuille.addEventListener('click', function (ev) {
+      if (ev.target.closest('.note.maintenant [data-action=heure-reelle]')) {
+        if (session) session.removeItem(CLE_HEURE);
+        location.reload();
+        return;
+      }
       var b = ev.target.closest('[data-action=annuler-fait]');
       if (!b) return;
       var f = faits();
@@ -352,16 +357,30 @@
         li.classList.toggle('courante', !!(courant && courant.id === cible));
         etat.textContent = f[id] ? 'faite à ' + f[id] : (a && a.id === cible ? 'à l\'heure' : '');
       });
-      // Où en est-on par rapport à l'heure.
+      // Où en est-on par rapport à l'heure : toujours dit en simulation, sinon seulement en cas d'écart.
       var n = maintenant();
       if (noteHeure) {
-        if (n && a && a !== courant) {
-          noteHeure.innerHTML = esc((n.simulee ? 'Heure simulée, ' : 'Il est ') + hFr(n.m) + ' : à l\'heure, c\'est « '
-            + a.querySelector('h2').textContent + ' ». ') + '<a href="#' + a.id + '">Y aller</a>';
-          noteHeure.hidden = false;
-        } else {
-          noteHeure.hidden = true;
+        var texte = '', lien = '';
+        if (n) {
+          var debut = (n.simulee ? 'Heure simulée : ' : 'Il est ') + hFr(n.m) + '. ';
+          var suivante = liste.filter(function (s) { return s.dataset.debut && Number(s.dataset.debut) > n.m; })[0];
+          if (a && a !== courant) {
+            texte = debut + 'À l\'heure, c\'est « ' + a.querySelector('h2').textContent + ' ». ';
+            lien = '<a href="#' + a.id + '">Y aller</a>';
+          } else if (a) {
+            if (n.simulee) texte = debut + 'Tu es sur l\'étape prévue à cette heure. ';
+          } else if (suivante) {
+            texte = debut + 'Ta prochaine étape commence à ' + hFr(Number(suivante.dataset.debut)) + ', '
+              + (Number(suivante.dataset.debut) - n.m < 60 ? 'dans ' + (Number(suivante.dataset.debut) - n.m) + ' min' : 'dans '
+              + hFr(Number(suivante.dataset.debut) - n.m)) + ' : « ' + suivante.querySelector('h2').textContent + ' ». ';
+            if (suivante !== courant) lien = '<a href="#' + suivante.id + '">La voir</a>';
+          } else if (liste.some(function (s) { return s.dataset.debut; })) {
+            texte = debut + 'Ta journée est finie. ';
+          }
+          if (texte && n.simulee) lien += (lien ? ' · ' : '') + '<button type="button" class="lien" data-action="heure-reelle">Revenir à l\'heure réelle</button>';
         }
+        noteHeure.innerHTML = esc(texte) + lien;
+        noteHeure.hidden = !texte;
       }
     };
 
@@ -376,7 +395,7 @@
   if (tableau) (function () {
     var deroule = JSON.parse(document.getElementById('deroule').textContent);
     var champ = document.getElementById('heure-sim');
-    var bReelle = document.querySelector('[data-action=heure-reelle]');
+    var bReelle = document.querySelector('.horloge [data-action=heure-reelle]');
     var noteSim = document.getElementById('note-sim');
     var REPETITION = 9 * 60;
 
