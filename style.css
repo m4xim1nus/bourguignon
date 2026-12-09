@@ -81,7 +81,6 @@ form.releves p { margin: .15rem 0 .4rem; font-size: .9rem; }
 form.releves .choix { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; margin-top: .35rem; }
 form.releves .choix label { display: flex; gap: .4rem; align-items: center; cursor: pointer; }
 form.releves input[type=radio] { width: 1.1rem; height: 1.1rem; accent-color: var(--accent); margin: 0; }
-#lien-brigade { word-break: break-all; background: var(--fond-note); padding: .6rem .9rem; font-size: .85rem; }
 button.secondaire { background: #fff; color: var(--accent); }
 
 /* Cases à cocher et relevés */
@@ -119,6 +118,94 @@ button { font: inherit; padding: .45rem .9rem; border: 1px solid var(--accent); 
   table.planning td.h { width: auto; }
 }
 
+/* Accueil : choix du rôle */
+ul.roles { list-style: none; padding: 0; margin: .4rem 0 1rem; border-top: 1px solid var(--filet); }
+ul.roles li { margin: 0; border-bottom: 1px solid var(--filet); }
+ul.roles a { display: block; padding: .75rem 0; color: inherit; text-decoration: none; }
+ul.roles a:hover .role, ul.roles a:focus .role { text-decoration: underline; }
+ul.roles .role { display: block; font-weight: 650; font-size: 1.1rem; color: var(--accent); }
+ul.roles .doux { display: block; font-size: .92rem; }
+
+/* Pages par rôle : feuille de route */
+.poste-tete h1 { margin-bottom: .1rem; }
+.poste-tete p { margin: 0 0 .6rem; font-size: .92rem; }
+.onglets {
+  position: sticky; top: 0; z-index: 2; background: #fff;
+  display: flex; gap: 1.2rem; overflow-x: auto; white-space: nowrap;
+  border-bottom: 1px solid var(--filet); margin: 0 -1rem; padding: 0 1rem;
+}
+.onglets a { color: var(--doux); text-decoration: none; padding: .7rem 0 .6rem; font-weight: 600; }
+.onglets a[aria-current] { color: var(--texte); box-shadow: inset 0 -3px 0 var(--accent); }
+html:not(.js) .onglets { position: static; }
+html.js .feuille .vue:not(.active), html.js .feuille .etape:not(.active) { display: none; }
+.vue > h2:first-child { margin-top: 1.4rem; }
+.note.maintenant { margin-top: .9rem; }
+
+.etape { padding-top: 1.1rem; }
+html:not(.js) .etape { border-top: 2px solid var(--texte); margin-top: 2rem; }
+.etape .quand { margin: 0; color: var(--doux); font-size: .92rem; font-variant-numeric: tabular-nums; }
+.etape > h2 { font-size: 1.45rem; line-height: 1.25; margin: .2rem 0 .6rem; }
+.etape h3 { font-size: 1rem; margin: 1.3rem 0 .3rem; }
+.etape ol > li, .etape ul > li { margin: .45rem 0; }
+.reglage { display: inline-block; margin: 0 0 .4rem; font-weight: 650; border-bottom: 2px solid var(--accent); }
+.repere { border-left: 3px solid var(--doux); padding-left: .8rem; }
+.attention { border-left: 3px solid var(--accent); padding-left: .8rem; margin: 1.3rem 0 .6rem; }
+.attention h3 { margin-top: 0; color: var(--accent); }
+.attention ul { padding-left: 1.1rem; margin-bottom: 0; }
+.etat-fait { color: var(--doux); font-size: .92rem; margin: -.2rem 0 .6rem; }
+.etape.faite > h2 { color: var(--doux); }
+
+.barre {
+  position: sticky; bottom: 0; z-index: 2; background: #fff;
+  display: flex; align-items: center; gap: .75rem;
+  border-top: 1px solid var(--filet); margin: 2rem -1rem 0; padding: .6rem 1rem calc(.6rem + env(safe-area-inset-bottom));
+}
+.barre .compteur { flex: 1; text-align: center; color: var(--doux); font-size: .88rem; font-variant-numeric: tabular-nums; }
+.barre button { min-height: 2.9rem; padding: .5rem 1rem; font-weight: 600; }
+.barre [data-action=fait] { min-width: 9.5rem; }
+button:disabled { opacity: .4; cursor: default; }
+button.lien { background: none; border: 0; padding: 0; color: var(--accent); text-decoration: underline; font-size: inherit; }
+a.bouton { display: inline-block; background: var(--accent); color: #fff; text-decoration: none; padding: .65rem 1.3rem; border-radius: 3px; font-weight: 600; }
+.suite { margin: 1.5rem 0 .5rem; }
+
+ol.journee { padding-left: 1.6rem; }
+ol.journee li { margin: 0; border-bottom: 1px solid var(--filet); }
+ol.journee a { display: flex; flex-wrap: wrap; gap: 0 .8rem; padding: .55rem 0; color: inherit; text-decoration: none; }
+ol.journee .h { min-width: 7.5rem; color: var(--doux); font-variant-numeric: tabular-nums; }
+ol.journee .h:empty { display: none; }
+ol.journee .t { flex: 1 1 14rem; }
+ol.journee .etat { width: 100%; font-size: .85rem; color: var(--doux); }
+ol.journee .etat:empty { display: none; }
+ol.journee li.faite .t { color: var(--doux); text-decoration: line-through; }
+ol.journee li.courante { box-shadow: inset 3px 0 0 var(--accent); }
+ol.journee li.courante a { padding-left: .6rem; }
+ol.journee li.courante .t { font-weight: 650; }
+
+details.regles { margin: 1.2rem 0; border-top: 1px solid var(--filet); border-bottom: 1px solid var(--filet); }
+details.regles summary { cursor: pointer; padding: .6rem 0; font-weight: 600; }
+ul.liens-aide > li { margin: .7rem 0; }
+
+/* Vue « Maintenant » du chef */
+.horloge { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .8rem; }
+.horloge input { font: inherit; font-size: 1.3rem; font-weight: 650; padding: .2rem .4rem; border: 1px solid var(--filet); border-radius: 3px; font-variant-numeric: tabular-nums; }
+ul.a-toi { padding-left: 1.1rem; }
+ul.a-toi li { font-weight: 600; }
+
+/* Relevés de sonde */
+form.sonde { display: flex; flex-wrap: wrap; gap: .6rem 1rem; align-items: flex-end; margin: .8rem 0 1rem; }
+form.sonde label { display: flex; flex-direction: column; font-size: .85rem; color: var(--doux); gap: .2rem; }
+form.sonde input, form.sonde select { font: inherit; color: var(--texte); padding: .4rem .5rem; border: 1px solid var(--filet); border-radius: 3px; background: #fff; }
+form.sonde input[name=t] { width: 5.5rem; }
+form.sonde button { min-height: 2.5rem; }
+#sonde-table tr.alerte td { color: var(--accent); }
+.etat-releves { font-weight: 600; }
+.lien-brigade { word-break: break-all; background: var(--fond-note); padding: .6rem .9rem; font-size: .85rem; }
+
+/* Lexique */
+dl.lexique dt { font-weight: 650; margin-top: 1rem; }
+dl.lexique dd { margin: .15rem 0 0; }
+dl.lexique dt:target { color: var(--accent); }
+
 @page { margin: 11mm 12mm; }
 @media print {
   html { font-size: 9.5pt; }
@@ -137,6 +224,10 @@ button { font: inherit; padding: .45rem .9rem; border: 1px solid var(--accent); 
   .gantt-grille { min-width: 0; }
   .gantt .bloc { border: 1px solid #999; }
   .etat { padding: 0 0 .4rem; border: 0; }
+  .onglets, .barre, .note.maintenant, .etat-fait { display: none !important; }
+  html.js .feuille .vue:not([hidden]), html.js .feuille .etape:not([hidden]) { display: block !important; }
+  .etape { border-top: 1px solid #999; margin-top: 1rem; break-inside: avoid-page; }
+  details.regles > *:not(summary) { display: block; }
 }
 
 input.champ { font: inherit; padding: .35rem .5rem; border: 1px solid var(--filet); border-radius: 3px; width: 100%; max-width: 20rem; }

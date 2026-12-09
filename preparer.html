@@ -11,7 +11,7 @@
 <body>
 <header class="site">
   <a class="site-nom" href="index.html">Bœuf bourguignon pour 25</a>
-  <nav aria-label="Pages"><a href="index.html">Vue d&#x27;ensemble</a><a href="samedi.html">Plan du samedi</a><a href="recette.html">Recette</a><a href="brigade.html">Brigade</a><a href="vendredi.html">Vendredi soir</a><a href="courses.html">Courses et matériel</a><a href="preparer.html" aria-current="page">Se préparer</a></nav>
+  <nav aria-label="Pages"><a href="index.html">Accueil</a><a href="chef.html">Chef</a><a href="samedi.html">Plan</a><a href="recette.html">Recette</a><a href="lexique.html">Lexique</a><a href="courses.html">Courses</a><a href="preparer.html" aria-current="page">Se préparer</a></nav>
 </header>
 <p id="etat-cuisine" class="etat"></p>
 <main>
@@ -24,12 +24,12 @@
   <li><label><input type="checkbox" data-cle="regime"><span>Savoir si 2 convives de plus prennent la cocotte végé : il faut alors 500 g de champignons géants en plus.</span></label></li>
   <li><label><input type="checkbox" data-cle="sel"><span>Peser le sel en 3 sachets étiquetés : 32 g (joues), 32 g (paleron), 15 g (queue).</span></label></li>
   <li><label><input type="checkbox" data-cle="sac"><span>Préparer le sac, léger pour le train (voir <a href="courses.html">Dans le sac du chef</a>).</span></label></li>
-  <li><label><input type="checkbox" data-cle="imprimer"><span>Si une imprimante est à portée : le plan du samedi et les fiches de poste. Sinon, tout se lit sur le téléphone.</span></label></li>
+  <li><label><input type="checkbox" data-cle="imprimer"><span>Si une imprimante est à portée : le plan du samedi et les pages de poste. Sinon, tout se lit sur le téléphone.</span></label></li>
 </ul>
 
 <h2>Vendredi soir, au château</h2>
 <ul class="coches">
-  <li><label><input type="checkbox" data-cle="releves"><span>Sonde dans la viande, salage, tests du four et de l'étuve, réponses saisies sur la page <a href="vendredi.html#releves">Vendredi soir</a>.</span></label></li>
+  <li><label><input type="checkbox" data-cle="releves"><span>Sonde dans la viande, découpe, salage, tests du four et de l'étuve, relevés saisis : les étapes du vendredi sur la <a href="chef.html#v-journee">page du chef</a>.</span></label></li>
   <li><label><input type="checkbox" data-cle="lien"><span>Envoyer le lien du plan à la brigade.</span></label></li>
 </ul>
 
@@ -49,7 +49,7 @@
   <dt><a href="https://www.americastestkitchen.com/recipes/7324-modern-beef-burgundy">America's Test Kitchen : Modern Beef Burgundy</a></dt>
   <dd>Le bourguignon entièrement au four : c'est la méthode qu'on a retenue.</dd>
   <dt><a href="https://www.americastestkitchen.com/recipes/5644-frozen-glazed-pearl-onions">America's Test Kitchen : grelots surgelés glacés</a></dt>
-  <dd>Exactement notre cas : on glace les oignons sans les décongeler.</dd>
+  <dd>Le geste du glaçage, sur des grelots : le même pour nos oignons blancs en botte.</dd>
   <dt><a href="https://ricardocuisine.com/en/articles/food-chemistry/643-how-to-perfect-the-art-of-braising">Ricardo : réussir un braisage</a></dt>
   <dd>Le liquide doit rester entre 85 et 90 °C, sous l'ébullition. C'est ce que la sonde doit montrer à 12 h 15.</dd>
 </dl>
@@ -61,7 +61,7 @@
   <li>Les colorer au four à 250 °C sur une plaque, pendant 30 min, en les retournant une fois. Noter si ça fume.</li>
   <li>Les braiser couverts à 150 °C avec une demi-bouteille de vin réduite et 40 cl de fond. Noter l'heure à laquelle chaque morceau passe le test du couteau.</li>
   <li>Goûter le jus avant puis après la réduction, sans le saler : c'est ainsi qu'on voit combien la réduction concentre le sel.</li>
-  <li>Glacer 300 g de grelots surgelés.</li>
+  <li>Glacer une botte d'oignons blancs.</li>
 </ol>
 
 <h2 id="sources">Sources</h2>
@@ -73,8 +73,8 @@
 </ul>
 
 </main>
-<footer class="site">Version du 8 décembre 2026. Dîner samedi à 20 h 30, samedi 12 décembre.</footer>
-<script type="application/json" id="questions">{"questions": [{"cle": "fours", "reponses": [{"v": "2", "libelle": "Oui, 2 fours", "court": "2 fours"}, {"v": "1", "libelle": "Non, un seul four", "court": "1 seul four"}]}, {"cle": "etuve", "reponses": [{"v": "braise", "libelle": "140 °C ou plus", "court": "étuve qui braise"}, {"v": "chaud", "libelle": "Entre 65 et 140 °C", "court": ""}, {"v": "non", "libelle": "Moins de 65 °C, ou elle ne marche pas", "court": "pas d'étuve"}]}, {"cle": "bacs", "reponses": [{"v": "oui", "libelle": "Oui", "court": ""}, {"v": "non", "libelle": "Non", "court": "sans bacs gastro au four"}]}, {"cle": "alarme", "reponses": [{"v": "non", "libelle": "Non", "court": ""}, {"v": "oui", "libelle": "Oui", "court": "coloration à 230 °C"}]}, {"cle": "sel", "reponses": [{"v": "oui", "libelle": "Oui", "court": ""}, {"v": "non", "libelle": "Non", "court": "salage samedi matin"}]}], "defaut": {"fours": "1", "etuve": "chaud", "bacs": "oui", "alarme": "non", "sel": "oui"}}</script>
+<footer class="site">Version du 9 décembre 2026. Dîner samedi à 20 h 30, samedi 12 décembre.</footer>
+<script type="application/json" id="questions">{"questions": [{"cle": "fours", "reponses": [{"v": "2", "libelle": "Oui, 2 fours", "court": "2 fours"}, {"v": "1", "libelle": "Non, un seul four", "court": "1 seul four"}]}, {"cle": "etuve", "reponses": [{"v": "braise", "libelle": "140 °C ou plus", "court": "étuve qui braise"}, {"v": "chaud", "libelle": "Entre 65 et 140 °C", "court": ""}, {"v": "non", "libelle": "Moins de 65 °C, ou elle ne marche pas", "court": "pas d'étuve"}]}, {"cle": "bacs", "reponses": [{"v": "oui", "libelle": "Oui", "court": ""}, {"v": "non", "libelle": "Non", "court": "sans bacs gastro au four"}]}, {"cle": "alarme", "reponses": [{"v": "non", "libelle": "Non", "court": ""}, {"v": "oui", "libelle": "Oui", "court": "coloration à 230 °C"}]}, {"cle": "sel", "reponses": [{"v": "oui", "libelle": "Oui", "court": ""}, {"v": "non", "libelle": "Non", "court": "découpe et salage samedi matin"}]}], "defaut": {"fours": "1", "etuve": "chaud", "bacs": "oui", "alarme": "non", "sel": "oui"}, "jour": "2026-12-12"}</script>
 <script src="app.js"></script>
 </body>
 </html>
